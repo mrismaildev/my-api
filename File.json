@@ -1,0 +1,205 @@
+{
+  "data": [
+    {
+      "id": 3,
+      "documentId": "c45npq70149p0jobft82ra1b",
+      "createdAt": "2025-09-05T09:58:52.115Z",
+      "updatedAt": "2025-09-05T10:08:48.148Z",
+      "publishedAt": "2025-09-05T10:08:48.157Z",
+      "title": "Laptop",
+      "price": 1200,
+      "product_image": [
+        {
+          "id": 21,
+          "documentId": "z33lqsdph0az5rsl76jjpb9k",
+          "name": "maicrophone.jpg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 7728,
+          "height": 5152,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_maicrophone.jpg",
+              "hash": "thumbnail_maicrophone_234eb87f89",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 234,
+              "height": 156,
+              "size": 2.99,
+              "sizeInBytes": 2989,
+              "url": "https://mrismaildev.github.io/Api-Images/bloototh.jpg"
+            }
+            
+         
+       
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "documentId": "z8oucspmeo7g6ybmtxi0536a",
+      "createdAt": "2025-09-05T10:09:38.244Z",
+      "updatedAt": "2025-09-05T10:09:38.244Z",
+      "publishedAt": "2025-09-05T10:10:22.560Z",
+      "title": "Laptop",
+      "price": 3000,
+      "product_image": [
+        {
+          "id": 20,
+          "documentId": "kog1t6ukqiq4hq09ob7mmhw2",
+          "name": "laptop.jpg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 6720,
+          "height": 4480,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_laptop.jpg",
+              "hash": "thumbnail_laptop_658f08f8ff",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 234,
+              "height": 156,
+              "size": 4.76,
+              "sizeInBytes": 4762,
+              "url": "https://mrismaildev.github.io/Api-Images/laptop.jpg"
+            }
+        
+        
+        
+          }
+
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "documentId": "c0iyv5w5k0bkz0uqvacdmrnw",
+      "createdAt": "2025-09-05T10:20:40.728Z",
+      "updatedAt": "2025-09-05T10:20:43.594Z",
+      "publishedAt": "2025-09-05T10:20:43.602Z",
+      "title": "Watch",
+      "price": 15,
+      "product_image": [
+        {
+          "id": 17,
+          "documentId": "uhq8ymc94u8mmqae9adttdan",
+          "name": "watch.jpg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 640,
+          "height": 427,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_watch.jpg",
+              "hash": "thumbnail_watch_5c23871730",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 234,
+              "height": 156,
+              "size": 3.48,
+              "sizeInBytes": 3482,
+              "url": "https://mrismaildev.github.io/Api-Images/watch.jpg"
+            }
+          }
+      
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "documentId": "xtpw6mlvw5ij0vjenx8phu13",
+      "createdAt": "2025-09-05T10:27:56.883Z",
+      "updatedAt": "2025-09-05T10:28:01.318Z",
+      "publishedAt": "2025-09-05T10:28:01.324Z",
+      "title": "Camra",
+      "price": 57,
+      "product_image": [
+        {
+          "id": 15,
+          "documentId": "wuedeyznzb9713i6dopervzj",
+          "name": "camera.jpg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 3476,
+          "height": 5000,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_camera.jpg",
+              "hash": "thumbnail_camera_d1f82f63f0",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 108,
+              "height": 156,
+              "size": 3.58,
+              "sizeInBytes": 3579,
+              "url": "https://mrismaildev.github.io/Api-Images/camera.jpg"
+            }
+      
+         
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "documentId": "pvnouanl86ntbb8ll4cqf2us",
+      "createdAt": "2025-09-05T10:29:51.764Z",
+      "updatedAt": "2025-09-05T10:29:54.628Z",
+      "publishedAt": "2025-09-05T10:29:54.635Z",
+      "title": "Coffimaker",
+      "price": 60,
+      "product_image": [
+        {
+          "id": 16,
+          "documentId": "on9gh2p65ht7b6q9ncl8da3a",
+          "name": "coffimaker.jpg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 3556,
+          "height": 5334,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_coffimaker.jpg",
+              "hash": "thumbnail_coffimaker_f22e88930b",
+              "ext": ".jpg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 104,
+              "height": 156,
+              "size": 5.51,
+              "sizeInBytes": 5509,
+              "url": "https://mrismaildev.github.io/Api-Images/coffimaker.jpg"
+            }
+          
+           
+          },
+          "hash": "coffimaker_f22e88930b",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "size": 2799.02,
+          "url": "/uploads/coffimaker_f22e88930b.jpg",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2025-09-05T09:57:43.220Z",
+          "updatedAt": "2025-09-05T09:57:43.220Z",
+          "publishedAt": "2025-09-05T09:57:43.220Z"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 5
+    }
+  }
+}
